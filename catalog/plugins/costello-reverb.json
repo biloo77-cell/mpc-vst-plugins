@@ -8,5 +8,5 @@
   "tags": ["fdn", "stereo", "soundpipe", "ducker"],
   "license": "LGPL-2.1-or-later",
   "summary": "Really versatile and simple reverb, based on Sean Costello's reverbsc, the 8-line modulated FDN reverb from Csound (rewritten by Istvan Varga, ported to Soundpipe by Paul Batchelor, as in AudioKit's CostelloReverb), totally reshaped to be smoother, from tiny rooms to endless tails, with a duck function to keep it clean and efficient in a mix.",
-  "screenshot": "https://raw.githubusercontent.com/biloo77-cell/mpc-vst-costello-reverb/0cb1aefeccc2d3c01da599551b9301694a6ba73b/docs/img/costello-reverb.png"
+  "screenshot": "https://raw.githubusercontent.com/biloo77-cell/mpc-vst-costello-reverb/eb5a41e5b99f588165a8312f0cfdf3b8f8e00162/docs/img/costello-reverb.png"
 }
